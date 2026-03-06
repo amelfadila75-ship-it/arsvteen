@@ -1,0 +1,97 @@
+*{padding: 0; margin: 0;}
+.container{height: 100vw;
+            width: 100vw;
+            color: #444;
+            background:#fadddc;
+            text-align: center;}
+.love,.yes,.no{
+    padding-top: 15%;
+}
+h1{font-size: 100px; margin-bottom: 30px;}
+h2{font-size: 60px; margin-bottom: 30px;}
+.love span{color:#eb908d;}
+.love a{text-decoration: none;
+    background: #eee;
+    padding:15px 30px;
+    margin:5px 10px;
+    border: 3px solid #ddd;
+    border-radius: 10px;
+    font-size: 24px;
+}
+.no a{text-decoration: none;
+    background: #eee;
+    padding:15px 30px;
+    margin:5px 10px;
+    border: 3px solid #ddd;
+    border-radius: 10px;
+    font-size: 24px;
+}
+#good{
+    background:#eee;
+    color:red;
+}
+#notgood{
+    background:#eee;
+    color:green;
+}
+#no{
+    background: #eee;
+    color:red;
+}
+#yes{
+    background: #eee;
+    color:green;
+}
+#again{
+    background: white;
+    color: #79c449;
+}
+#maybe{
+    background: white;
+    color: #49a3c4;
+}
+#nah{
+    background: white;
+    color: red;
+}
+#yeah{
+    background: white;
+    color: green;
+}
+#okay{
+    background: white;
+    color: #49a3c4;
+}
+#karina1, #karina2{
+    background: white;
+    color: #eb908d;
+    text-decoration: none;
+    background: #eee;
+    padding:15px 30px;
+    margin:5px 10px;
+    border: 3px solid #ddd;
+    border-radius: 10px;
+    font-size: 24px;
+}
+.img-yes{
+    height:200px;
+    width:230px;
+    animation: heart 8s linear infinite;
+}
+.img-no{
+    height: 150px;
+    width: 150px;
+    animation:heart 8s linear infinite;
+}
+.img-karina{
+    height: 500px;
+    width: 500px;
+}
+
+@keyframes heart{
+    0%{transform: scale(1);}
+    25%{transform: scale(1.05);}
+    40%{transform: scale(1);}
+    60%{transform: scale(1.05);}
+    100%{transform: scale(1);}
+}
